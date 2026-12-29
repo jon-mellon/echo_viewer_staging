@@ -1,4 +1,4 @@
-import { aggregateGroupLinks, linkKey } from "./dag_link_aggregation.mjs?v=3e593d0fe6eb42b9";
+import { aggregateGroupLinks, linkKey } from "./dag_link_aggregation.mjs?v=0b456556e03aa053";
 
 export const COMPILED_DAG_FORMAT = "echo-compiled-dag-v1";
 export const DAG_COMPILER_VERSION = "1";

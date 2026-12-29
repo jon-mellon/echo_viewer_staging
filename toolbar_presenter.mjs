@@ -1,4 +1,4 @@
-import { h, replaceChildren } from "./dom_builder.mjs?v=3e593d0fe6eb42b9";
+import { h, replaceChildren } from "./dom_builder.mjs?v=0b456556e03aa053";
 
 export function diagnosticViewTitle(state, anchorsReady) {
   if (!anchorsReady) return "";

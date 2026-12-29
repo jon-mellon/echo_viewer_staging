@@ -1,7 +1,7 @@
 "use strict";
 
-import { computeDagLayout, dagNodeBoxes } from "./dag_layout.mjs?v=3e593d0fe6eb42b9";
-import { routeEdges, studyArrowCorridor } from "./dag_router.mjs?v=3e593d0fe6eb42b9";
+import { computeDagLayout, dagNodeBoxes } from "./dag_layout.mjs?v=0b456556e03aa053";
+import { routeEdges, studyArrowCorridor } from "./dag_router.mjs?v=0b456556e03aa053";
 
 function nodeBounds(layout) {
   let left = Infinity, right = -Infinity, top = Infinity, bottom = -Infinity;

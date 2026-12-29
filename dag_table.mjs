@@ -1,5 +1,5 @@
-import { directedGroupLabels } from "./dag_exports.mjs?v=3e593d0fe6eb42b9";
-import { CONTROL_WARNING } from "./confounder_status.mjs?v=3e593d0fe6eb42b9";
+import { directedGroupLabels } from "./dag_exports.mjs?v=0b456556e03aa053";
+import { CONTROL_WARNING } from "./confounder_status.mjs?v=0b456556e03aa053";
 
 // A table of exactly what the graph draws. Each row is a path: the variables
 // along it are buttons that open their definitions, and the arrows between

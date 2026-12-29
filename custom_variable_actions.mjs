@@ -1,4 +1,4 @@
-import { h } from "./dom_builder.mjs?v=3e593d0fe6eb42b9";
+import { h } from "./dom_builder.mjs?v=0b456556e03aa053";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 // Lucide "pencil" and "trash-2".

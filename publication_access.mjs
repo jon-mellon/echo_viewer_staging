@@ -1,5 +1,5 @@
-import { publishedFileUrl } from "./schema_source.mjs?v=3e593d0fe6eb42b9";
-import { getPublishedRow } from "./cloudflare_api.mjs?v=3e593d0fe6eb42b9";
+import { publishedFileUrl } from "./schema_source.mjs?v=0b456556e03aa053";
+import { getPublishedRow } from "./cloudflare_api.mjs?v=0b456556e03aa053";
 
 /** The folder holding one publication's files in R2. */
 export function publicSchemaBaseUrl(_client, storagePrefix) {

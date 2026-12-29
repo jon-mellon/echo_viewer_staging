@@ -1,6 +1,6 @@
-import { h, replaceChildren } from "./dom_builder.mjs?v=3e593d0fe6eb42b9";
-import { variableSchema, studyDecisionBundle } from "./schema_views.mjs?v=3e593d0fe6eb42b9";
-import { publicSchemaProjection } from "./public_schema_projection.mjs?v=3e593d0fe6eb42b9";
+import { h, replaceChildren } from "./dom_builder.mjs?v=0b456556e03aa053";
+import { variableSchema, studyDecisionBundle } from "./schema_views.mjs?v=0b456556e03aa053";
+import { publicSchemaProjection } from "./public_schema_projection.mjs?v=0b456556e03aa053";
 
 /**
  * The Custom variables page: a filterable table of the variables the user made

@@ -1,6 +1,6 @@
 "use strict";
 
-import { computeDagRender } from "./dag_render_compute.mjs?v=3e593d0fe6eb42b9";
+import { computeDagRender } from "./dag_render_compute.mjs?v=0b456556e03aa053";
 
 self.addEventListener("message", (event) => {
   const { requestId, input } = event.data;

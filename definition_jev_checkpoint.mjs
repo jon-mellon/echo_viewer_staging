@@ -1,4 +1,4 @@
-import { openLocalDatabase } from "./local_schema_store.mjs?v=3e593d0fe6eb42b9";
+import { openLocalDatabase } from "./local_schema_store.mjs?v=0b456556e03aa053";
 
 const RUNS = "jev_runs";
 const BATCHES = "jev_batches";

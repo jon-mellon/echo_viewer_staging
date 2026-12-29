@@ -1,7 +1,7 @@
-import { h, replaceChildren } from "./dom_builder.mjs?v=3e593d0fe6eb42b9";
-import { causalNeighborhood, MAX_NEIGHBORHOOD_DEPTH } from "./causal_neighborhood.mjs?v=3e593d0fe6eb42b9";
-import { pathView } from "./dag_table.mjs?v=3e593d0fe6eb42b9";
-import { DIAGNOSTIC_STATUSES, CONTROL_WARNING, LIGHT_STATUSES, diagnosticReviewRows } from "./confounder_status.mjs?v=3e593d0fe6eb42b9";
+import { h, replaceChildren } from "./dom_builder.mjs?v=0b456556e03aa053";
+import { causalNeighborhood, MAX_NEIGHBORHOOD_DEPTH } from "./causal_neighborhood.mjs?v=0b456556e03aa053";
+import { pathView } from "./dag_table.mjs?v=0b456556e03aa053";
+import { DIAGNOSTIC_STATUSES, CONTROL_WARNING, LIGHT_STATUSES, diagnosticReviewRows } from "./confounder_status.mjs?v=0b456556e03aa053";
 
 const TASK_CLASSES = { identify: "task-identify", causes: "task-causes", consequences: "task-consequences" };
 const plural = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;

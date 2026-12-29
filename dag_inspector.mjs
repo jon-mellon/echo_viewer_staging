@@ -1,5 +1,5 @@
-import { directedGroupLabels } from "./dag_exports.mjs?v=3e593d0fe6eb42b9";
-import { displayPaperTableKey } from "./dag_display.mjs?v=3e593d0fe6eb42b9";
+import { directedGroupLabels } from "./dag_exports.mjs?v=0b456556e03aa053";
+import { displayPaperTableKey } from "./dag_display.mjs?v=0b456556e03aa053";
 
 export function diagnosticEvidenceDirection(link, {
   showConfoundersOnly = false,

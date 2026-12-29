@@ -1,4 +1,4 @@
-import * as projectOps from "./dag_project.mjs?v=3e593d0fe6eb42b9";
+import * as projectOps from "./dag_project.mjs?v=0b456556e03aa053";
 
 export function createDagEventController({
   state, elements: els, dagNetwork,

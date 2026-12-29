@@ -1,14 +1,14 @@
-import { rawLinksBetween } from "./dag_link_aggregation.mjs?v=3e593d0fe6eb42b9";
+import { rawLinksBetween } from "./dag_link_aggregation.mjs?v=0b456556e03aa053";
 
 // Project data operations. Callers supply timestamps/IDs and duplicate-cluster
 // members; no operation reads UI state, storage, the clock or the network.
 // Unchanged records are shared. Treat all returned data as read-only until the
 // UI adapter applies it; copying entire projects per variable would be wasteful.
 
-import * as visibility from "./variable_visibility.mjs?v=3e593d0fe6eb42b9";
+import * as visibility from "./variable_visibility.mjs?v=0b456556e03aa053";
 
-/** @typedef {import("./app_contracts.mjs?v=3e593d0fe6eb42b9").Project} Project */
-/** @typedef {import("./app_contracts.mjs?v=3e593d0fe6eb42b9").Group} Group */
+/** @typedef {import("./app_contracts.mjs?v=0b456556e03aa053").Project} Project */
+/** @typedef {import("./app_contracts.mjs?v=0b456556e03aa053").Group} Group */
 
 export function withoutGroupReviewStatus(group) {
   const { status, ...definition } = group;

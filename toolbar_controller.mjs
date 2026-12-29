@@ -1,4 +1,4 @@
-import { createToolbarPresenter } from "./toolbar_presenter.mjs?v=3e593d0fe6eb42b9";
+import { createToolbarPresenter } from "./toolbar_presenter.mjs?v=0b456556e03aa053";
 
 export function createToolbarController({ state, elements, dagGroups, groupById }) {
   const presenter = createToolbarPresenter({ state, elements, groupById });

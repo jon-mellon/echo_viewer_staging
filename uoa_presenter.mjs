@@ -1,5 +1,5 @@
-import { PERSON_UOA_SENTINEL } from "./dag_uoa.mjs?v=3e593d0fe6eb42b9";
-import { h, replaceChildren } from "./dom_builder.mjs?v=3e593d0fe6eb42b9";
+import { PERSON_UOA_SENTINEL } from "./dag_uoa.mjs?v=0b456556e03aa053";
+import { h, replaceChildren } from "./dom_builder.mjs?v=0b456556e03aa053";
 
 export function createUoaPresenter({ state, elements, visibleVariables, matches, getAllParts,
   supportedByAnchors, truncate, onSelect, onRemoveSeed }) {

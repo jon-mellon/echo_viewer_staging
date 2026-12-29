@@ -1,9 +1,9 @@
 // Pure derived links. Ordering, target-pair direction and evidence IDs follow the viewer rules.
-export { pairKey } from "./edge_keys.mjs?v=3e593d0fe6eb42b9";
-import { pairKey } from "./edge_keys.mjs?v=3e593d0fe6eb42b9";
+export { pairKey } from "./edge_keys.mjs?v=0b456556e03aa053";
+import { pairKey } from "./edge_keys.mjs?v=0b456556e03aa053";
 
-/** @typedef {import("./app_contracts.mjs?v=3e593d0fe6eb42b9").Project} Project */
-/** @typedef {import("./app_contracts.mjs?v=3e593d0fe6eb42b9").AggregatedLink} AggregatedLink */
+/** @typedef {import("./app_contracts.mjs?v=0b456556e03aa053").Project} Project */
+/** @typedef {import("./app_contracts.mjs?v=0b456556e03aa053").AggregatedLink} AggregatedLink */
 
 // A record supports an edge only when its claim is "present". Records without a
 // claim (legacy data) count as present; "absent" and "uncertain" are evidence only.

@@ -1,5 +1,5 @@
-import { loadGroupingSchemaFolder } from "./grouping_schema_loader.mjs?v=3e593d0fe6eb42b9";
-import { variableSchema, studyDecisionBundle } from "./schema_views.mjs?v=3e593d0fe6eb42b9";
+import { loadGroupingSchemaFolder } from "./grouping_schema_loader.mjs?v=0b456556e03aa053";
+import { variableSchema, studyDecisionBundle } from "./schema_views.mjs?v=0b456556e03aa053";
 
 /** Read definitions or decisions independently, including older publications. */
 export async function loadSchemaView(baseUrl, view = "variables", fetchImpl = fetch) {
